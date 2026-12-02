@@ -481,17 +481,3 @@ The generated code should be tested with different inputs before integrating it 
 
 Thus, the engineering problem was divided into multiple prompt stages and the outputs were used to develop a structured solution for the PathFinder X project.
 
-## Conclusion
-
-The experiment demonstrated that prompt chaining helps solve complex engineering problems by dividing them into smaller and manageable tasks.
-
-The use of sequential prompts improved the organization of requirements, architecture, algorithm, code, testing and documentation.
-
-Prompt chaining is an effective technique for developing engineering projects with Generative AI because it supports step-by-step development and allows each stage to be reviewed and validated.
-
-## References
-
-1. OpenAI - https://openai.com
-2. Google Gemini - https://gemini.google.com
-3. PathFinder X GitHub Repository - https://github.com/Astlejoe789/PathFinder-X
-4. Python Documentation - https://docs.python.org/3
