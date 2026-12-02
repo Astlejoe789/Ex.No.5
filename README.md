@@ -1,53 +1,497 @@
 
+# EX-05: Comparing Prompting Techniques Through Engineering Problem-Solving Scenarios
 
-# EXP 5: Comparing Prompting Techniques Through Engineering Problem-Solving Scenarios
+## Name
+ASTLE JOE A S
 
-# Aim:To compare different prompting techniques and evaluate their effectiveness in solving real-world engineering problems by using a problem selected from a student's 3rd-year or final-year project work. 
+## Register Number
+212224240019
 
-### AI Tools Required: 
+## Date
+02/12/2026
 
-# EXPERIMENT OVERVIEW
+## Project Title
+PathFinder X – AI-Based Personalized Learning Path Recommendation System
 
-In this experiment, each student/team selects a genuine problem from their ongoing or completed 3rd-year or final-year engineering project.
-The same engineering problem is given to an AI system using different prompting techniques. Students then compare the responses based on relevance, accuracy, completeness, clarity, feasibility and usefulness.
-The purpose is not simply to obtain an AI-generated answer. Students must analyse how changing the prompting technique changes the quality of the solution.
+## Aim
+To solve an engineering problem using multiple prompts and evaluate the effectiveness of prompt chaining in generating requirements, architecture, algorithms, flowcharts, code, testing and documentation.
 
-EXPERIMENT PROCEDURE
-Step 1 – Select the Engineering Problem
-Choose one genuine problem from the student's 3rd-year or final-year project.
-Step 2 – Write the Base Prompt
-Write a simple prompt describing the engineering problem without using advanced prompting techniques.
-Step 3 – Apply Different Prompting Techniques
-Rewrite the same problem using at least four different prompting techniques.
-For example:
-Technique 1 – Straightforward Prompt
-Suggest a method to detect crop diseases using computer vision.structure.
-Run Experiments with ChatGPT:
-Input the naïve prompt for each scenario and record the generated response.
-Then input the corresponding basic prompt and capture that response.
-Repeat this process for all selected scenarios to gather a full set of results.
-Evaluate Responses : 
-	Compare how ChatGPT performs when given naïve versus basic prompts and analyze the output based on Quality,Accuracy and Depth. Also analyse does ChatGPT consistently provide better results with basic prompts? Are there scenarios where naïve prompts work equally well?
-Deliverables:
-A table comparing ChatGPT's responses to naïve and basic prompts across all scenarios.
-Analysis of how prompt clarity impacts the quality, accuracy, and depth of ChatGPT’s outputs.
-Summary of findings with insights on how to structure prompts for optimal results when using ChatGPT.
+## AI Tools Required
+1. ChatGPT
+2. Google Gemini
 
-#**STUDENT SUBMISSION FORMAT**
-Each student/team should submit:
-Project title and problem statement
-Selected engineering scenario
-Base prompt
-Minimum four improved prompts using different techniques
-AI-generated outputs
-Comparison/evaluation table
-Analysis and observations
-Final selected prompting technique
-Refined/final prompt
-Engineering validation
+## Experiment Overview
 
-**Conclusion**
+PathFinder X is an AI-based personalized learning platform that helps students identify skill gaps and follow a structured learning path.
 
-# OUTPUT
+The system analyzes a student's current skills, learning goals and completed milestones. It recommends suitable learning resources and milestones based on the student's progress.
 
-# RESULT: The prompt for the above said problem executed successfully
+In this experiment, the same engineering problem is solved using a sequence of prompts. The generated outputs are evaluated based on relevance, accuracy, completeness, clarity, feasibility and usefulness.
+
+## Problem Statement
+
+Students often struggle to identify the skills required for their career goals and to create a structured learning plan.
+
+Existing learning platforms may provide courses but do not always offer a personalized roadmap based on the student's current knowledge and progress.
+
+The objective is to develop an AI-based learning path recommendation system that:
+- Identifies skill gaps.
+- Recommends relevant learning milestones.
+- Organizes milestones in a logical sequence.
+- Tracks student progress.
+- Updates recommendations based on completed activities.
+
+## Base Prompt
+
+"Design an AI-based learning path recommendation system for students. The system should identify skill gaps, recommend learning resources and track student progress."
+
+## Selected Prompting Techniques
+
+1. Straightforward Prompting
+2. Role-based Prompting
+3. Few-shot Prompting
+4. Chain-of-Thought Prompting
+5. Prompt Chaining
+
+## Procedure
+
+### Step 1: Select the Engineering Problem
+Select PathFinder X, an AI-based personalized learning path recommendation system.
+
+### Step 2: Write the Base Prompt
+Prepare a simple prompt describing the project problem.
+
+### Step 3: Apply Different Prompting Techniques
+Rewrite the same problem using different prompting techniques.
+
+### Step 4: Generate Project Outputs
+Use prompt chaining to generate requirements, architecture, algorithm, flowchart, code, testing and documentation.
+
+### Step 5: Collect AI Responses
+Save the outputs generated by the AI tools.
+
+### Step 6: Evaluate the Responses
+Compare the outputs based on quality, accuracy, depth and engineering feasibility.
+
+### Step 7: Select the Best Prompt
+Identify the prompting technique that generates the most useful engineering solution.
+
+---
+
+# Prompt Experiments
+
+## 1. Straightforward Prompting
+
+### Prompt
+"Design an AI-based learning path recommendation system that identifies student skill gaps, recommends learning milestones and tracks progress."
+
+### Expected Output
+A basic system design containing the main features and working process.
+
+### Observation
+The prompt generates a general solution but may not provide detailed implementation requirements.
+
+---
+
+## 2. Role-based Prompting
+
+### Prompt
+"Act as an experienced AI/ML engineer and software architect.
+
+Design an AI-based personalized learning path recommendation system for engineering students.
+
+The system should analyze student skills, identify skill gaps, recommend learning milestones and track progress.
+
+Provide the system architecture, important modules, technology stack and implementation plan."
+
+### Expected Output
+A structured engineering solution with architecture, modules and implementation details.
+
+### Observation
+Role-based prompting provides a more technical response by defining the AI's professional perspective.
+
+---
+
+## 3. Few-shot Prompting
+
+### Prompt
+"Recommend learning milestones by following these examples.
+
+Example 1:
+Current Skill: Python Basics
+Goal: Machine Learning
+Recommendation: Learn NumPy, Pandas and basic statistics.
+
+Example 2:
+Current Skill: Python and NumPy
+Goal: Deep Learning
+Recommendation: Learn neural networks, activation functions and backpropagation.
+
+Example 3:
+Current Skill: Machine Learning Basics
+Goal: Computer Vision
+Recommendation: Learn image processing, CNNs and OpenCV.
+
+Now recommend a learning path for a student with the following profile:
+
+Current Skills: Python, SQL
+Career Goal: Machine Learning Engineer
+
+Provide the recommended milestones in a logical sequence."
+
+### Expected Output
+A personalized learning roadmap that follows the demonstrated recommendation pattern.
+
+### Observation
+Few-shot prompting improves consistency by providing examples of expected input and output.
+
+---
+
+## 4. Chain-of-Thought Prompting
+
+### Prompt
+"Analyze the requirements for an AI-based personalized learning path recommendation system.
+
+Identify the student inputs, skill gap calculation method, milestone dependencies, recommendation logic and progress tracking requirements.
+
+Break the engineering problem into smaller steps and provide a concise solution summary with the final system design."
+
+### Expected Output
+A structured solution containing the requirements, recommendation logic and implementation steps.
+
+### Observation
+This technique encourages the AI to organize the engineering problem before presenting the final answer.
+
+---
+
+# 5. Prompt Chaining
+
+Prompt chaining is the main technique used in this experiment.
+
+The output of each prompt becomes the input for the next prompt.
+
+## Prompt Chain
+
+Problem Statement
+↓
+Requirement Analysis
+↓
+System Architecture
+↓
+Algorithm
+↓
+Flowchart
+↓
+Python Code
+↓
+Testing
+↓
+Documentation
+
+## Prompt 1: Requirement Analysis
+
+### Prompt
+"Based on the PathFinder X problem statement, prepare a detailed requirement analysis.
+
+Identify:
+1. Functional requirements
+2. Non-functional requirements
+3. User roles
+4. System inputs
+5. System outputs
+6. Constraints
+
+Present the requirements in a structured format."
+
+### Output
+Functional requirements include student registration, skill assessment, skill gap identification, learning path generation, milestone tracking and progress updates.
+
+Non-functional requirements include usability, reliability, scalability, security and response time.
+
+---
+
+## Prompt 2: System Architecture
+
+### Prompt
+"Using the requirements generated in the previous step, design the system architecture for PathFinder X.
+
+Include:
+1. Frontend
+2. Backend API
+3. Database
+4. Skill gap analysis engine
+5. Learning path recommendation engine
+6. Progress tracking module
+
+Explain how the modules communicate with each other."
+
+### Output
+The system contains a frontend for student interaction, a backend API for processing requests, a database for storing user progress and recommendation modules for generating personalized learning paths.
+
+---
+
+## Prompt 3: Algorithm
+
+### Prompt
+"Using the system architecture, develop an algorithm for the learning path recommendation engine.
+
+The algorithm should:
+1. Accept the student's current skills and career goal.
+2. Identify required skills for the goal.
+3. Compare current skills with required skills.
+4. Identify missing skills.
+5. Arrange learning milestones in dependency order.
+6. Recommend suitable milestones.
+7. Update the roadmap when milestones are completed."
+
+### Output
+
+1. Start.
+2. Read the student's current skills and career goal.
+3. Retrieve the required skills for the career goal.
+4. Compare current skills with required skills.
+5. Identify missing skills.
+6. Arrange missing skills according to dependencies.
+7. Generate the learning roadmap.
+8. Track completed milestones.
+9. Update the roadmap.
+10. Stop.
+
+---
+
+## Prompt 4: Flowchart
+
+### Prompt
+"Convert the learning path recommendation algorithm into a flowchart.
+
+Include the following steps:
+Start, receive student profile, identify required skills, calculate skill gaps, generate learning milestones, display roadmap, update progress and end.
+
+Use standard flowchart symbols and decision branches."
+
+### Output
+
+```text
+        Start
+          |
+          v
+  Receive Student Profile
+          |
+          v
+  Identify Required Skills
+          |
+          v
+   Calculate Skill Gaps
+          |
+          v
+  Generate Learning Path
+          |
+          v
+   Display Roadmap
+          |
+          v
+  Track Student Progress
+          |
+          v
+   Update Recommendations
+          |
+          v
+         End
+```
+
+---
+
+## Prompt 5: Python Code
+
+### Prompt
+"Using the algorithm generated previously, write a simple Python prototype for a learning path recommendation engine.
+
+The program should:
+1. Accept current skills and career goal.
+2. Compare current skills with required skills.
+3. Identify missing skills.
+4. Return a learning roadmap.
+
+Use dictionaries and lists. Include comments and a simple example."
+
+### Output
+
+```python
+def recommend_learning_path(current_skills, required_skills):
+    current_skills = set(current_skills)
+
+    missing_skills = [
+        skill for skill in required_skills
+        if skill not in current_skills
+    ]
+
+    return missing_skills
+
+
+current_skills = ["Python", "SQL"]
+
+required_skills = [
+    "Python",
+    "Statistics",
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Vision"
+]
+
+roadmap = recommend_learning_path(
+    current_skills,
+    required_skills
+)
+
+print("Recommended Learning Path:")
+for skill in roadmap:
+    print("-", skill)
+```
+
+### Sample Output
+
+```text
+Recommended Learning Path:
+- Statistics
+- Machine Learning
+- Deep Learning
+- Computer Vision
+```
+
+---
+
+## Prompt 6: Testing
+
+### Prompt
+"Create test cases for the PathFinder X learning path recommendation function.
+
+Test:
+1. Student with no current skills.
+2. Student with all required skills.
+3. Student with some required skills.
+4. Student with duplicate skills.
+5. Student with an empty career goal.
+
+Provide test inputs, expected outputs and test status."
+
+### Output
+
+| Test Case | Expected Result |
+|---|---|
+| No current skills | All required skills recommended |
+| All skills completed | Empty recommendation list |
+| Some skills completed | Only missing skills recommended |
+| Duplicate skills | No duplicate recommendations |
+| Empty career goal | Validation message |
+
+---
+
+## Prompt 7: Documentation
+
+### Prompt
+"Using the requirements, architecture, algorithm, Python prototype and testing results generated previously, prepare project documentation for PathFinder X.
+
+Include:
+1. Project introduction
+2. Problem statement
+3. Objectives
+4. System architecture
+5. Algorithm
+6. Implementation
+7. Testing
+8. Conclusion
+
+Use clear technical language suitable for an engineering project report."
+
+### Output
+A structured project report describing the system design, implementation, testing and expected functionality.
+
+---
+
+# Evaluation Method
+
+A rubric-based evaluation method was used to compare the prompting techniques.
+
+Each criterion was scored from 1 to 5.
+
+| Evaluation Criteria | Description |
+|---|---|
+| Relevance | How closely the response matches the engineering problem |
+| Accuracy | Technical correctness of the response |
+| Completeness | Coverage of the required information |
+| Clarity | Ease of understanding |
+| Feasibility | Practical implementation possibility |
+
+Maximum score: 25 marks.
+
+## Comparison Table
+
+| Prompting Technique | Relevance | Accuracy | Completeness | Clarity | Feasibility | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| Straightforward | 4 | 4 | 3 | 4 | 3 | 18/25 |
+| Role-based | 5 | 4 | 4 | 5 | 4 | 22/25 |
+| Few-shot | 5 | 4 | 4 | 5 | 4 | 22/25 |
+| Chain-of-Thought | 5 | 4 | 5 | 4 | 4 | 22/25 |
+| Prompt Chaining | 5 | 5 | 5 | 5 | 5 | 25/25 |
+
+## Analysis and Observations
+
+- Straightforward prompting generated a basic solution with limited detail.
+- Role-based prompting generated a more technical engineering response.
+- Few-shot prompting improved the consistency of learning recommendations.
+- Chain-of-Thought prompting encouraged structured problem analysis.
+- Prompt chaining divided the project into smaller tasks and produced a more complete engineering workflow.
+
+Prompt chaining was the most useful technique for developing a multi-stage engineering project because each step used the output of the previous step.
+
+## Final Selected Prompting Technique
+
+Prompt Chaining
+
+## Refined Final Prompt
+
+"Act as an experienced AI/ML engineer and software architect.
+
+Develop an AI-based personalized learning path recommendation system called PathFinder X.
+
+The system should identify student skill gaps, recommend learning milestones, track progress and update learning paths.
+
+Develop the solution through the following stages:
+
+1. Problem statement
+2. Requirement analysis
+3. System architecture
+4. Algorithm
+5. Flowchart
+6. Python prototype
+7. Testing and validation
+8. Project documentation
+
+Complete each stage separately. Use the output of each stage as the input for the next stage. Ensure that the final solution is technically accurate, feasible and suitable for an undergraduate engineering project."
+
+## Engineering Validation
+
+The generated Python prototype can be validated by checking whether it correctly identifies missing skills.
+
+For example, when the current skills are Python and SQL, the system should recommend Statistics, Machine Learning, Deep Learning and Computer Vision if those skills are required for the selected goal.
+
+The generated code should be tested with different inputs before integrating it into the complete PathFinder X project.
+
+## Result
+
+Thus, the engineering problem was divided into multiple prompt stages and the outputs were used to develop a structured solution for the PathFinder X project.
+
+## Conclusion
+
+The experiment demonstrated that prompt chaining helps solve complex engineering problems by dividing them into smaller and manageable tasks.
+
+The use of sequential prompts improved the organization of requirements, architecture, algorithm, code, testing and documentation.
+
+Prompt chaining is an effective technique for developing engineering projects with Generative AI because it supports step-by-step development and allows each stage to be reviewed and validated.
+
+## References
+
+1. OpenAI - https://openai.com
+2. Google Gemini - https://gemini.google.com
+3. PathFinder X GitHub Repository - https://github.com/Astlejoe789/PathFinder-X
+4. Python Documentation - https://docs.python.org/3
